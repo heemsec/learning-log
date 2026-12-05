@@ -1,0 +1,47 @@
+# Secrets and local credentials.
+# Templates with no secrets stay committable.
+.env*
+!.env.example
+!.env.sample
+*.key
+*.pem
+
+# Packet captures. Scapy lessons load files such as http.cap;
+# keep those binaries and any pcap/pcapng dumps out of the repo.
+*.pcap
+*.pcapng
+*.cap
+
+# Python bytecode and tool caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# macOS / Windows junk
+.DS_Store
+Thumbs.db
+
+# Editors and IDEs
+.idea/
+.vscode/
+.vs/
+.cursor/
+*.swp
+*.swo
+*~
